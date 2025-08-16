@@ -1,0 +1,208 @@
+# ===== JAVA & MAVEN =====
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== IDE FILES =====
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+# VS Code
+.vscode/
+
+# ===== OPERATING SYSTEM =====
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.tmp
+*.temp
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===== APPLICATION SPECIFIC =====
+# Generated CSV output files
+*.csv
+!sample.csv
+!lobster-data/*.csv
+
+# Chronicle Queue data files
+*.cq4
+*.cq4t
+chronicle-queue/
+
+# JMH benchmark results
+*.jmh
+jmh-result*.json
+jmh-result*.txt
+
+# Performance monitoring outputs
+performance-*.log
+latency-*.dat
+jitter-plots/
+
+# Trading strategy logs
+strategy-*.log
+trades-*.log
+orders-*.log
+
+# Risk management logs
+risk-*.log
+violations-*.log
+
+# Temporary data files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Protocol adapter data
+fix-sessions/
+itch-data/
+
+# ===== SECURITY & CREDENTIALS =====
+# Never commit these!
+*.key
+*.p12
+*.jks
+*.keystore
+config/production.properties
+secrets.properties
+credentials.json
+.env
+.env.local
+.env.production
+
+# ===== BENCHMARKING & ANALYSIS =====
+# JMH generated files
+target/generated-sources/
+target/generated-test-sources/
+
+# Profiling outputs
+*.hprof
+*.prof
+*.nps
+
+# GC logs
+gc*.log
+
+# Flight recorder files
+*.jfr
+
+# ===== DOCUMENTATION GENERATED =====
+# JavaDoc
+docs/
+javadoc/
+
+# PlantUML generated diagrams
+*.png
+*.svg
+!docs/architecture.png
+
+# ===== LOBSTER DATA =====
+# Large LOBSTER files (except sample)
+lobster-data/*.csv
+!lobster-data/sample.csv
+lobster-data/*.gz
+lobster-data/*.zip
+
+# ===== COMMENTS =====
+# This gitignore covers:
+# 1. All Maven build artifacts in target/
+# 2. IDE-specific files and directories
+# 3. OS-specific temporary files
+# 4. Generated CSV output files (trades.csv, orders.csv)
+# 5. JMH benchmark artifacts and results
+# 6. Chronicle Queue database files
+# 7. Any security-sensitive files
+# 8. Large LOBSTER data files (except sample.csv)
+# 9. Temporary and backup files
+# 10. Performance profiling outputs
